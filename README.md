@@ -1,6 +1,6 @@
 # Federico Block
 
-**Technology and media since 1992, online since 1994. From SGI in television to voice and LLMs. Two exits.**
+**Technology and media since 1992, publishing online since 1994. From SGI in television to voice and LLMs. Two exits.**
 
 Founder of [Mindgeist](https://mindgeist.com) · Madrid · [LinkedIn](https://www.linkedin.com/in/federicoblock/)
 
