@@ -28,10 +28,13 @@ Innovation and strategy consultant for media, marketing and communication. I hel
 
 ## Spin-offs
 
-Small open-source tools that escaped from bigger projects:
+Small open-source tools and a library that escaped from bigger projects:
 
-- [pi-here](https://github.com/fedeblock/pi-here): per-folder launcher for the Pi coding agent, with Ollama.
+- [frameline](https://github.com/fedeblock/frameline): a small timeline library for marking time, frame-exact, SMPTE drop-frame included, no dependencies (~7 KB). On [npm](https://www.npmjs.com/package/frameline).
+- [subtitle-studio](https://github.com/fedeblock/subtitle-studio): transcription, translation and subtitle editing, all local on Apple Silicon. Exports SRT and VTT.
 - [timecode-calc](https://github.com/fedeblock/timecode-calc): SMPTE timecode calculator, web and desktop.
+- [pi-here](https://github.com/fedeblock/pi-here): per-folder launcher for the Pi coding agent, with Ollama.
+- [samba-key](https://github.com/fedeblock/samba-key): self-hosted page for a Samba server's users to change their own password. Written by a local Qwen model through Pi.
 - [mqttaudio-mindgeist](https://github.com/fedeblock/mqttaudio-mindgeist): MQTT-controlled audio player, adapted for BLK Assistant (fork of mqttaudio).
 
 ---
@@ -65,10 +68,13 @@ Consultor de innovación y estrategia para medios, marketing y comunicación. Ay
 
 #### Spin-offs
 
-Herramientas pequeñas que se escaparon de proyectos mayores, en código abierto:
+Herramientas pequeñas y una librería que se escaparon de proyectos mayores, en código abierto:
 
-- [pi-here](https://github.com/fedeblock/pi-here): lanzador por carpeta para el agente de código Pi, con Ollama.
+- [frameline](https://github.com/fedeblock/frameline): una librería de línea de tiempo para marcar tiempo con precisión de fotograma, con timecode SMPTE (drop-frame incluido) y sin dependencias (~7 KB). En [npm](https://www.npmjs.com/package/frameline).
+- [subtitle-studio](https://github.com/fedeblock/subtitle-studio): transcripción, traducción y edición de subtítulos, todo en local en Apple Silicon. Exporta SRT y VTT.
 - [timecode-calc](https://github.com/fedeblock/timecode-calc): calculadora de timecode SMPTE, web y escritorio.
+- [pi-here](https://github.com/fedeblock/pi-here): lanzador por carpeta para el agente de código Pi, con Ollama.
+- [samba-key](https://github.com/fedeblock/samba-key): web autoalojada para que quienes usan un servidor Samba cambien su propia contraseña. La programó un modelo Qwen en local, a través de Pi.
 - [mqttaudio-mindgeist](https://github.com/fedeblock/mqttaudio-mindgeist): reproductor de audio controlado por MQTT, adaptado para BLK Assistant (fork de mqttaudio).
 
 </details>
