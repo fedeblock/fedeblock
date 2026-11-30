@@ -14,7 +14,7 @@ Innovation and strategy consultant for media, marketing and communication. I hel
 
 - **Mindgeist** · Founder · 2008–present<br>
   AI and voice strategy, phygital experiences (retail, digital signage, computer vision) and digital transformation for brands, agencies and institutions. Top publisher by volume of Spanish-language Alexa skills (Spain, Mexico and Hispanic US).
-- **By Cycle** · CTO, strategy and creative<br>
+- **By Cycle** · Founder, CTO, strategy and creative<br>
   Mobile marketing agency. Acquired by Buongiorno Vitaminic (2007).
 - **Tsubcero** · Founder and director<br>
   Argentina's first digital communication agency. Acquired by WPP/Ogilvy (2001).
@@ -54,7 +54,7 @@ Consultor de innovación y estrategia para medios, marketing y comunicación. Ay
 
 - **Mindgeist** · Fundador · 2008–hoy<br>
   Estrategia de IA y voz, experiencias phygital (retail, cartelería digital, *computer vision*) y transformación digital para marcas, agencias e instituciones. Primer editor, por volumen, de skills de Alexa en español (España, México y EE. UU. hispano).
-- **By Cycle** · CTO, estrategia y creatividad<br>
+- **By Cycle** · Fundador, CTO, estrategia y creatividad<br>
   Agencia de marketing móvil. Adquirida por Buongiorno Vitaminic (2007).
 - **Tsubcero** · Fundador y director<br>
   La primera agencia de comunicación digital de Argentina. Adquirida por WPP/Ogilvy (2001).
