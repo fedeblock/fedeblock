@@ -34,6 +34,7 @@ Small open-source tools and a library that escaped from bigger projects:
 - [subtitle-studio](https://github.com/fedeblock/subtitle-studio): transcription, translation and subtitle editing, all local on Apple Silicon. Exports SRT and VTT.
 - [timecode-calc](https://github.com/fedeblock/timecode-calc): SMPTE timecode calculator, web and desktop.
 - [pi-here](https://github.com/fedeblock/pi-here): per-folder launcher for the Pi coding agent, with Ollama.
+- [pi-here-bench](https://github.com/fedeblock/pi-here-bench): benchmark for local models and Pi setups. It runs the same tasks, changes one thing at a time and measures passes, time and tokens, with data that never leaves your machine. [Report on four local models](https://fedeblock.github.io/cuatro-modelos-locales/informe-comparativo.html).
 - [samba-key](https://github.com/fedeblock/samba-key): self-hosted page for a Samba server's users to change their own password. Written by a local Qwen model through Pi.
 - [mqttaudio-mindgeist](https://github.com/fedeblock/mqttaudio-mindgeist): MQTT-controlled audio player, adapted for BLK Assistant (fork of mqttaudio).
 
@@ -74,6 +75,7 @@ Herramientas pequeñas y una librería que se escaparon de proyectos mayores, en
 - [subtitle-studio](https://github.com/fedeblock/subtitle-studio): transcripción, traducción y edición de subtítulos, todo en local en Apple Silicon. Exporta SRT y VTT.
 - [timecode-calc](https://github.com/fedeblock/timecode-calc): calculadora de timecode SMPTE, web y escritorio.
 - [pi-here](https://github.com/fedeblock/pi-here): lanzador por carpeta para el agente de código Pi, con Ollama.
+- [pi-here-bench](https://github.com/fedeblock/pi-here-bench): banco de pruebas para modelos locales y configuraciones de Pi. Corre las mismas tareas, cambia una sola cosa y mide cuántas pasan, cuánto tardan y cuántos tokens gastan, con datos que no salen de tu equipo. [Informe de cuatro modelos locales](https://fedeblock.github.io/cuatro-modelos-locales/informe-comparativo.html).
 - [samba-key](https://github.com/fedeblock/samba-key): web autoalojada para que quienes usan un servidor Samba cambien su propia contraseña. La programó un modelo Qwen en local, a través de Pi.
 - [mqttaudio-mindgeist](https://github.com/fedeblock/mqttaudio-mindgeist): reproductor de audio controlado por MQTT, adaptado para BLK Assistant (fork de mqttaudio).
 
